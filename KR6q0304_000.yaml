@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6q0304/x/v1/juan/0
+seq: 0
+front:
+  text: 淮海肇和尚語録總目通州報恩光孝禪寺平江府雙塔壽寧萬歲禪寺建康府清凉廣慧禪寺台州萬年報恩光孝禪寺平江府萬壽報恩光孝禪寺溫州江心龍翔興慶禪寺慶元府阿育王山廣利禪寺臨安府淨慈報恩光孝禪寺景德靈隱禪寺徑山興聖萬壽禪寺佛祖讚頌
+  hash: sha256:780c4d02e01fd6a29ad8d9d1fe1f5ff5bd56e17664d920cdc001c238da3c12ac
+  markers:
+  - {type: 其他, offset: 0, content: 淮海肇和尚語錄總目, id: KR6q0304_X_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 淮海原肇禪師語錄
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1370.xml
+    old_id: X69n1370
+hash: sha256:af7d7f145ecd438de69508f84cccaacff39b5dc8d3c2586390c3ac8835b7f1f5
