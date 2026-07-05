@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0304_000.yaml, hash: 'sha256:af7d7f145ecd438de69508f84cccaacff39b5dc8d3c2586390c3ac8835b7f1f5'}
-  - {seq: 1, filename: KR6q0304_001.yaml, hash: 'sha256:cf155ddf505203143a3c3bfa7478b537177fa0ab7a72dd60858c4576c10ce7bc'}
+  - {seq: 0, filename: KR6q0304_000.yaml, hash: 'sha256:d2f75fc331b88bd2875c98e18b2a0fde705257c283e9a4000ba548fc568afab8'}
+  - {seq: 1, filename: KR6q0304_001.yaml, hash: 'sha256:7feb1c754de50a7ccad6f8b0681bea78c5e3f037694454dd2e27780932948a31'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0304_000.markers.yaml, hash: 'sha256:be4f6c592472edb40d70be2af81b180038315397afb84c0410a169a6ac85e6d6'}
-  - {seq: 1, role: markers, filename: assets/KR6q0304_001.markers.yaml, hash: 'sha256:b9becc94a602b587d49c3c65848b29b91a41e57f8705138d7efc83dbf776fd96'}
+  - {seq: 0, role: markers, filename: assets/KR6q0304_000.markers.yaml, hash: 'sha256:6bb4bda26399b116fea0fa315da0a969bae59f8040a5cc464410220c760f0528'}
+  - {seq: 1, role: markers, filename: assets/KR6q0304_001.markers.yaml, hash: 'sha256:5eca1294c93873f9dfb47d625ab778ece0d1af2aa4f4f289e49fcab4865f2405'}
 table_of_contents:
 - ref:
     seq: 0
@@ -447,7 +447,4 @@ table_of_contents:
   label: 送虎丘徹維那之靈隱(介石子也)
   type: mulu
   level: 1
-hash: sha256:1df60b2e219ced0b2a3782f51a6ea669ffefe3cb0332ea4d0594be1780822a27
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:67b05ac958ad08f28d4dca0dedf355fe5778ca9b269a244c5a082c38df9544f2
