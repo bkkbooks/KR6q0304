@@ -11,6 +11,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR6q0304_X_000-0773a06, ed: X, 'n': 0773a06}
   - {type: line-break, offset: 0, content: '', id: KR6q0304_X_000-0773a07, ed: X, 'n': 0773a07}
   - {type: line-break, offset: 0, content: '', id: KR6q0304_X_000-0348a01, ed: R121, 'n': 0348a01}
+  - {type: substitution, offset: 6, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: line-break, offset: 9, content: '', id: KR6q0304_X_000-0773a08, ed: X, 'n': 0773a08}
   - {type: line-break, offset: 9, content: '', id: KR6q0304_X_000-0348a02, ed: R121, 'n': 0348a02}
   - {type: line-break, offset: 9, content: '', id: KR6q0304_X_000-0773a09, ed: X, 'n': 0773a09}
@@ -25,6 +26,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR6q0304_X_000-0773a11, ed: X, 'n': 0773a11}
   - {type: line-break, offset: 28, content: '', id: KR6q0304_X_000-0348a05, ed: R121, 'n': 0348a05}
   - {type: xml-element, offset: 28, content: '', id: itemX69p0773a1101, name: item, role: open, attrs: {'xml:id': itemX69p0773a1101}}
+  - {type: substitution, offset: 32, original: 凉, replacement: 涼, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17200}}
   - {type: xml-element, offset: 37, content: '', id: itemX69p0773a1101_end, name: item, role: close, attrs: {'xml:id': itemX69p0773a1101}}
   - {type: line-break, offset: 37, content: '', id: KR6q0304_X_000-0773a12, ed: X, 'n': 0773a12}
   - {type: line-break, offset: 37, content: '', id: KR6q0304_X_000-0348a06, ed: R121, 'n': 0348a06}
@@ -82,4 +84,4 @@ markers:
   - {type: line-break, offset: 108, content: '', id: KR6q0304_X_000-0348b01, ed: R121, 'n': 0348b01}
   body: []
   back: []
-hash: sha256:6bb4bda26399b116fea0fa315da0a969bae59f8040a5cc464410220c760f0528
+hash: sha256:9a2db7f94ee90f101859e5e6e4584787fa4a5216f7966246c497f18666d445f1

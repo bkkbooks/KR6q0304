@@ -1,8 +1,8 @@
 canonical_identifier: bkk:krp/KR6q0304/x/v1/juan/0
 seq: 0
 front:
-  text: 淮海肇和尚語錄總目通州報恩光孝禪寺平江府雙塔壽寧萬歲禪寺建康府清凉廣慧禪寺台州萬年報恩光孝禪寺平江府萬壽報恩光孝禪寺溫州江心龍翔興慶禪寺慶元府阿育王山廣利禪寺臨安府淨慈報恩光孝禪寺景德靈隱禪寺徑山興聖萬壽禪寺佛祖讚頌
-  hash: sha256:26c45799bb96da8052c8af8c1fa0ddd222ac7770c340a8e09b04ee583939ee06
+  text: 淮海肇和尚語録總目通州報恩光孝禪寺平江府雙塔壽寧萬歲禪寺建康府清涼廣慧禪寺台州萬年報恩光孝禪寺平江府萬壽報恩光孝禪寺溫州江心龍翔興慶禪寺慶元府阿育王山廣利禪寺臨安府淨慈報恩光孝禪寺景德靈隱禪寺徑山興聖萬壽禪寺佛祖讚頌
+  hash: sha256:09ee3893063a0ab788116b3e48f62e9aded8fcbfc545b5c99adb489e5d0340db
   markers:
   - {type: 其他, offset: 0, content: 淮海肇和尚語錄總目, id: KR6q0304_X_000-mulu-1, level: '1'}
 body:
@@ -16,4 +16,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X69/X69n1370.xml
     old_id: X69n1370
-hash: sha256:d2f75fc331b88bd2875c98e18b2a0fde705257c283e9a4000ba548fc568afab8
+hash: sha256:5f46d371ea0799fa2ce3af7552e9a49ecf75873e3dd5dcba0968d483a9df0fc2
