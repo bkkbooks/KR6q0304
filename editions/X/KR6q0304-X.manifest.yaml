@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0304_000-X.yaml, hash: 'sha256:d2f75fc331b88bd2875c98e18b2a0fde705257c283e9a4000ba548fc568afab8'}
+  - {seq: 0, filename: KR6q0304_000-X.yaml, hash: 'sha256:9c6dbdce37e16c0e393be260ac0ed9a91afd238dd12fc4d7c1cbdb365f9ba7e1'}
   - {seq: 1, filename: KR6q0304_001-X.yaml, hash: 'sha256:7feb1c754de50a7ccad6f8b0681bea78c5e3f037694454dd2e27780932948a31'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0304_000-X.markers.yaml, hash: 'sha256:970d65f2a7449d4cec307a1707b491a7e14bc0bd47d5a9ec84267c16bd9da307'}
+  - {seq: 0, role: markers, filename: assets/KR6q0304_000-X.markers.yaml, hash: 'sha256:e49f622efbf144ffcb187bec740a0711273ebedca3498cf902fd1f7cc34a6b7d'}
   - {seq: 1, role: markers, filename: assets/KR6q0304_001-X.markers.yaml, hash: 'sha256:e0fe8bc703a847699ae721f9aa0726bb5bcdf8821514ea5ca09e712e94c1a79b'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0304_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 淮海肇和尚語錄總目
@@ -445,4 +445,4 @@ table_of_contents:
   label: 送虎丘徹維那之靈隱(介石子也)
   type: mulu
   level: 1
-hash: sha256:e8014d7ae6fc1f57f2ada7a402bb1ba570f901795212af6b6e7b95f59ac217c7
+hash: sha256:da177674dd4429e01f261da2f7f48c76528f7b1f9de700d8fc058d30cd7e000d

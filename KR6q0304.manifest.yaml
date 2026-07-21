@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0304_000.yaml, hash: 'sha256:5f46d371ea0799fa2ce3af7552e9a49ecf75873e3dd5dcba0968d483a9df0fc2'}
+  - {seq: 0, filename: KR6q0304_000.yaml, hash: 'sha256:77cabd410dae0dec56ba4760ece71fbbe8df9814458173c7d87517d99e15d278'}
   - {seq: 1, filename: KR6q0304_001.yaml, hash: 'sha256:66f21552581093970266ba19c8eae7b77aaaaef19f60ce09c73002cc3e23c144'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0304_000.markers.yaml, hash: 'sha256:9a2db7f94ee90f101859e5e6e4584787fa4a5216f7966246c497f18666d445f1'}
+  - {seq: 0, role: markers, filename: assets/KR6q0304_000.markers.yaml, hash: 'sha256:be570a72e122a9f83a85ce2aac75a296d8439cec25a55277d3c921d7917313fb'}
   - {seq: 1, role: markers, filename: assets/KR6q0304_001.markers.yaml, hash: 'sha256:b7d9732e6be042f14b6409297adc6fb7104772220be3195fc8139f141c98265a'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0304_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 淮海肇和尚語錄總目
@@ -447,7 +447,7 @@ table_of_contents:
   label: 送虎丘徹維那之靈隱(介石子也)
   type: mulu
   level: 1
-hash: sha256:845ba060c652a26fcd5d015ade6af5b28f2b8ec7274877d89dfa61a160e63a96
+hash: sha256:a7ea10ac34755691eee7c8046d497900f88e9ab2b43cb8a93c7085e7cd7267a2
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
